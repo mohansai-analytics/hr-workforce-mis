@@ -1,5 +1,16 @@
 # Workforce and payroll
 
+## 2025 operating review
+
+[Interactive Excel dashboard](Executive.xlsx) · [Power BI source and DAX tests](Management_PBIP.zip) · [Validation](Dashboard_QA.md) · [Results](Reconciled.csv) · [Defect register](Dashboard_Defects.csv)
+
+Choose a scope in B2 to compare 2025 with 2024. Breakdown compares all groups. The operating data are synthetic. External US benchmarks appear separately in Review.xlsx and on the benchmark report page.
+
+![Executive workbook rendered with LibreOffice](Executive.png)
+
+The revised Power BI source compares Hires vs Exits by month and shows Exits by team. Extract the full archive and open Management/Sales.pbip. The existing PowerBI folder preserves the earlier version. Native desktop testing and PBIX export are pending.
+
+
 In 2026-10, net flow reached 163.00 thousand events, compared with 55.00 a year earlier. This US benchmark is separate from the synthetic operating case in INR.
 
 ![Excel dashboard](Excel.png)
