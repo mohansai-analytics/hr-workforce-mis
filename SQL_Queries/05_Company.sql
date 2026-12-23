@@ -1,0 +1,4 @@
+CREATE TABLE operating_events ("month" text NOT NULL, "team" text NOT NULL, "employee" integer NOT NULL, "joined" integer NOT NULL, "exited" integer NOT NULL, "weekdays" integer NOT NULL, "leave" integer NOT NULL, "absent" integer NOT NULL, "present" integer NOT NULL, "pay_inr" integer NOT NULL, PRIMARY KEY(month,team,employee), CHECK(present+absent+"leave"=weekdays AND joined IN (0,1) AND exited IN (0,1)));
+\copy operating_events FROM 'Synthetic/Events.csv' WITH (FORMAT CSV, HEADER true)
+CREATE VIEW case_results AS SELECT month,team,sum(1-joined) AS amount0,sum(joined) AS amount1,sum(exited) AS amount2,sum(1-exited) AS amount3,sum(pay_inr) AS amount4 FROM operating_events GROUP BY 1,2;
+SELECT team, sum(present)::numeric/sum(weekdays) AS attendance, sum(absent) AS absence_days, sum(pay_inr) AS payroll FROM operating_events GROUP BY team;

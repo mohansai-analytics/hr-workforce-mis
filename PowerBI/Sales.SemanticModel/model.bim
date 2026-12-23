@@ -1,0 +1,200 @@
+{
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Public",
+        "columns": [
+          {
+            "name": "Period",
+            "dataType": "string",
+            "sourceColumn": "Period",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year",
+            "dataType": "string",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quarter",
+            "dataType": "string",
+            "sourceColumn": "Quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Hires",
+            "dataType": "double",
+            "sourceColumn": "Hires",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Separations",
+            "dataType": "double",
+            "sourceColumn": "Separations",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quits",
+            "dataType": "double",
+            "sourceColumn": "Quits",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Layoffs",
+            "dataType": "double",
+            "sourceColumn": "Layoffs",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Public",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Payload = Text.Combine({\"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\"}),",
+                "    Items = Json.Document(Binary.Decompress(Binary.FromText(Payload,BinaryEncoding.Base64),Compression.Deflate)),",
+                "    Source = Table.FromRows(Items, {\"Period\",\"Year\",\"Quarter\",\"Hires\",\"Separations\",\"Quits\",\"Layoffs\"}),",
+                "    Result = Table.TransformColumnTypes(Source, {{\"Period\", type text}, {\"Year\", type text}, {\"Quarter\", type text}, {\"Hires\", type number}, {\"Separations\", type number}, {\"Quits\", type number}, {\"Layoffs\", type number}}, \"en-US\")",
+                "in Result"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Latest Hires",
+            "expression": "VAR LastKey = MAX('Public'[Period]) RETURN CALCULATE(MAX('Public'[Hires]), 'Public'[Period]=LastKey)",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Latest Separations",
+            "expression": "VAR LastKey = MAX('Public'[Period]) RETURN CALCULATE(MAX('Public'[Separations]), 'Public'[Period]=LastKey)",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Latest Quits",
+            "expression": "VAR LastKey = MAX('Public'[Period]) RETURN CALCULATE(MAX('Public'[Quits]), 'Public'[Period]=LastKey)",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Latest Layoffs",
+            "expression": "VAR LastKey = MAX('Public'[Period]) RETURN CALCULATE(MAX('Public'[Layoffs]), 'Public'[Period]=LastKey)",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Net flow",
+            "expression": "[Latest Hires]-[Latest Separations]",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Periods",
+            "expression": "DISTINCTCOUNT('Public'[Period])",
+            "formatString": "0"
+          },
+          {
+            "name": "Case Opening",
+            "expression": "VAR Cutoff = MIN('Company'[Month]) RETURN CALCULATE(SUM('Company'[Opening]),'Company'[Month]=Cutoff)",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Case Hires",
+            "expression": "SUM('Company'[Hires])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Case Exits",
+            "expression": "SUM('Company'[Exits])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Case Closing",
+            "expression": "VAR Cutoff = MAX('Company'[Month]) RETURN CALCULATE(SUM('Company'[Closing]),'Company'[Month]=Cutoff)",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Case Payroll INR",
+            "expression": "SUM('Company'[Payroll INR])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Turnover",
+            "expression": "DIVIDE([Case Exits],([Case Opening]+[Case Closing])/2)",
+            "formatString": "0.0%"
+          }
+        ]
+      },
+      {
+        "name": "Company",
+        "columns": [
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Team",
+            "dataType": "string",
+            "sourceColumn": "Team",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Opening",
+            "dataType": "double",
+            "sourceColumn": "Opening",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Hires",
+            "dataType": "double",
+            "sourceColumn": "Hires",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Exits",
+            "dataType": "double",
+            "sourceColumn": "Exits",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Closing",
+            "dataType": "double",
+            "sourceColumn": "Closing",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Payroll INR",
+            "dataType": "double",
+            "sourceColumn": "Payroll INR",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Company",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Payload = Text.Combine({\"bZfPil03DMbfZdanYMmSbL1AoesUughZhBJooSQhbd6/n+R775GdMMOcxXxY/um/379/48byS6O36+3dx38+/ft2jXb1Sy7zi7s1a/7hqqpf//788fOfn96uyRfhBx+ePpl11/3x8dunv758/xdKF+jkcrq6irHMXfnu+9evX77993ZRs0shpDYu6d26jF352+8Q0Uy78RUf4mq3iG8M3J8uvmxezMN5HqqfYkwxO3QVg9IxDv/I8FkdwzvGeGDght3mDze8MRq+Dgwjt36LesGYOKtdoyMa7Ca8qyoG43oTzM6jkey6irHiOx0Yap1OuzfGMk0EOcLhqrtyYXjaDRxtRKwlZFKSqmc0Bm7Zp1C9nmwYlK4LGlc47tAVDNxfn9GYYzAddl8YuL5mviCprDfvbVfe0QgMy2jYLF7RghGsPTGk6az5qUc0Olw3FRh9uLRdt0cjnOyK2mAEWA+7N8aI+618GdRo+K5cGPbAkAtOma1mvR0Ycg2EBGEdQ3fVjREebpkqbQyxQ1cxFBh8+bz6oCneDrs3hmcvSEcPEedDuTAk3Zchm4oKKqJRMOKkJwb12lfGhuEZtfiQt9EPXcVAt8D9HMoBrehh98awgHhEg4e248yFMfK01almG7V454YRfl5JJd4PVcXIThUYaKIuu65ieEaDGuI80XL9NPzzcGhnoV35LI6sIOZLCXXZynG+ZVW2KlALtz7brqocmfIIMsPwOE4rHAmQnRRZjcIVnYflGpDsuZEyw9qoncOfIMzZhYjhcdKO35eIWgEZ2dOGXaw0bciueoGAgAPEro67zT523QZCWZiRWJNQcXwYrmUep2ZiTfzf5q5cHPSIGgKDntvK7KA6yS3zLwMyzPVQ3Ry2ijcmgmHEzF23J1ZOcov6cP7Bbs0reXhaMFalAtdJni2N0QNbN/VimI9woD40wjFaabq0TXL3DEcmi0JWb3eO8tUnIwUNI5r5MPziKJ5GJ9JxGl/haKvOM63Qhtqz6+q+WOnqunCMTNZXN9VjsQqAtT8gC02RMGNXnqsVQof+purymoJ6rlYBkAFpAOnTX01Qy2oVABESxshkm6O1W1QDIgsEO4mQ3pufHqtVAOQ4ahjSaONtHudVkJ4tPzJLzbscZ5aIhLOfIKLSjzMXSM/JkCBols2LqCxXoy+QNc6JD1UBgbEEidQyu9u9/rheWQ6b+NgkOc/cQOiR/YgIYy/elU+Q9GBEhmlY9XVdrzgHdRQ8liutcZMztdJ7CaK8gchPakQyMIam/xpeei5YUb4JApejJ8zXRqllwYpGkCAYEojHpEKrW8sKWZS8qg23XbWB5ABuUcLNrfr5XLGWD/P5EaaPMwuIPFIrQKbezw8tK1YAJIggtZpJvaJtTSt66kS2WpuYcruqgMhKgwTpOpR25f4A4efmflSnnSArIrGUT3Y67rhAZK33jHEc2049rixZQRA1gs3IOlbFuas2kOwwLYeDzZrPx5qVG8CKCLrqeL2k9FyzeK72yxqbh5Afd1wgjydI0EaTrjld16zVATMiyNnBu6qA2No+W2yBo9mwXXk+CWm1X/J7JdNzz2J9bB6ZWnNz9mvP4rkMdwoQrO9F5FtE8o2EAweSS2xXFZDHQCTcclrT2jz8JzWydjJsgTQO5ZZaKyL46zoH912ZIP1R7B21gifXlFtU96xJaTQee+gw3XxX3SABkCA41TFw6DjvHIi0QOJ9QYflOtlX+seLT52Yd+UC4Ux+6nC5cTT+W1Qm+1xzLlPLUJm6qwqIrOYR6zYhIHSct4OE8QTBo+UHyzfII12jjjFxzQ7rC6TlVEoQNXCV43hLrayRiMgwhHdXFRB7gKCokC6zxu6c7LLeVNAbmFUOyzeIr3Uw0h+VTt535RMkczpSC5na0RE+/A8=\"}),",
+                "    Items = Json.Document(Binary.Decompress(Binary.FromText(Payload,BinaryEncoding.Base64),Compression.Deflate)),",
+                "    Source = Table.FromRows(Items, {\"Month\",\"Team\",\"Opening\",\"Hires\",\"Exits\",\"Closing\",\"Payroll INR\"}),",
+                "    Result = Table.TransformColumnTypes(Source, {{\"Month\", type text}, {\"Team\", type text}, {\"Opening\", type number}, {\"Hires\", type number}, {\"Exits\", type number}, {\"Closing\", type number}, {\"Payroll INR\", type number}}, \"en-US\")",
+                "in Result"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

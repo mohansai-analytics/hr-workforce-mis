@@ -1,0 +1,5 @@
+series_id,label,unit
+JTSHIL,Hires,thousand events
+JTSTSL,Separations,thousand events
+JTSQUL,Quits,thousand events
+JTSLDL,Layoffs,thousand events
